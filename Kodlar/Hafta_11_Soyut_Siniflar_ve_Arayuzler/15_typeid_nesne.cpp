@@ -1,0 +1,29 @@
+// Kaynak: 15_typeid_nesne.cpp
+#include <iostream>
+#include <string>
+#include <typeinfo>
+struct ISensor {
+    virtual ~ISensor() = default;
+    virtual std::string oku() const = 0;
+};
+struct Lidar : public ISensor {
+    std::string oku() const override { return "Lidar 120 cm"; }
+};
+struct Ultrasonik : public ISensor {
+    std::string oku() const override { return "Ultrasonik 35 cm"; }
+};
+
+void turYaz(const ISensor& s) {
+    if (typeid(s) == typeid(Lidar)) {
+        std::cout << "Lidar bulundu\n";
+    } else {
+        std::cout << "Başka sensör\n";
+    }
+}
+
+int main() {
+    Lidar on;
+    Ultrasonik arka;
+    turYaz(on);
+    turYaz(arka);
+}
