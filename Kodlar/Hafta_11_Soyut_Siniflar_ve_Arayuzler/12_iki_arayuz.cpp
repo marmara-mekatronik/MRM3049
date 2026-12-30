@@ -1,15 +1,18 @@
 // Kaynak: 12_iki_arayuz.cpp
 #include <iostream>
 #include <string>
-struct ISensor {
+class ISensor {
+public:
     virtual ~ISensor() = default;
     virtual std::string oku() const = 0;
 };
-struct IHaberlesme {
+class IHaberlesme {
+public:
     virtual ~IHaberlesme() = default;
     virtual void gonder(const std::string& veri) const = 0;
 };
-struct AkilliLidar : public ISensor, public IHaberlesme {
+class AkilliLidar : public ISensor, public IHaberlesme {
+public:
     std::string oku() const override { return "Lidar 120 cm"; }
     void gonder(const std::string& veri) const override {
         std::cout << "TX | " << veri << "\n";

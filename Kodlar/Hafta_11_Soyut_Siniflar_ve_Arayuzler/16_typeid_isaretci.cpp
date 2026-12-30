@@ -2,11 +2,13 @@
 #include <iostream>
 #include <string>
 #include <typeinfo>
-struct ISensor {
+class ISensor {
+public:
     virtual ~ISensor() = default;
     virtual std::string oku() const = 0;
 };
-struct Lidar : public ISensor {
+class Lidar : public ISensor {
+public:
     std::string oku() const override { return "Lidar 120 cm"; }
 };
 

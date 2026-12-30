@@ -1,18 +1,22 @@
 // Kaynak: 11_mesajlasma.cpp
 #include <iostream>
 #include <string>
-struct ISensor {
+class ISensor {
+public:
     virtual ~ISensor() = default;
     virtual std::string oku() const = 0;
 };
-struct IHaberlesme {
+class IHaberlesme {
+public:
     virtual ~IHaberlesme() = default;
     virtual void gonder(const std::string& veri) const = 0;
 };
-struct Lidar : public ISensor {
+class Lidar : public ISensor {
+public:
     std::string oku() const override { return "Lidar 120 cm"; }
 };
-struct SeriPort : public IHaberlesme {
+class SeriPort : public IHaberlesme {
+public:
     void gonder(const std::string& veri) const override {
         std::cout << "TX | " << veri << "\n";
     }

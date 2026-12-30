@@ -1,12 +1,15 @@
 // Kaynak: 14_imu_kalibrasyon.cpp
 #include <iostream>
 #include <string>
-struct ISensor {
+class ISensor {
+public:
     virtual ~ISensor() = default;
     virtual std::string oku() const = 0;
 };
-struct IMU : public ISensor {
+class IMU : public ISensor {
+private:
     int sapma = 2;
+public:
     std::string oku() const override {
         return "IMU " + std::to_string(sapma) + " derece/s";
     }

@@ -1,14 +1,17 @@
 // Kaynak: 05_eksik_uygulama.cpp
 #include <iostream>
-struct Eyleyici {
+class Eyleyici {
+public:
     virtual ~Eyleyici() = default;
     virtual void calis() const = 0;
     virtual void dur() const = 0;
 };
-struct Motor : public Eyleyici {
+class Motor : public Eyleyici {
+public:
     void dur() const override { std::cout << "Dur\n"; }
 };
-struct ServoMotor : public Motor {
+class ServoMotor : public Motor {
+public:
     void calis() const override { std::cout << "90 derece\n"; }
 };
 

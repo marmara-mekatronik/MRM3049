@@ -1,11 +1,13 @@
 // Kaynak: 10_haberlesme_arayuzu.cpp
 #include <iostream>
 #include <string>
-struct IHaberlesme {
+class IHaberlesme {
+public:
     virtual ~IHaberlesme() = default;
     virtual void gonder(const std::string& veri) const = 0;
 };
-struct SeriPort : public IHaberlesme {
+class SeriPort : public IHaberlesme {
+public:
     void gonder(const std::string& veri) const override {
         std::cout << "TX | " << veri << "\n";
     }
