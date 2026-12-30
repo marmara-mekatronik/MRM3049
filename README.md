@@ -22,6 +22,7 @@ Bu depo, **MRM3049 Nesne Yönelimli Programlama** dersi kapsamında paylaşılan
 | **09** | Sınıfların İleri Düzeyi ve Kopyalama Semantiği | [Hafta 09 PDF](./Ders_Notlari/Hafta_09_Siniflar.pdf) | [Hafta 09 Kodlar](./Kodlar/Hafta_09_Siniflar/) | 27 |
 | **10** | Kalıtım ve Çok Biçimlilik | [Hafta 10 PDF](./Ders_Notlari/Hafta_10_Kalitim_ve_Polimorfizm.pdf) | [Hafta 10 Kodlar](./Kodlar/Hafta_10_Kalitim_ve_Polimorfizm/) | 19 |
 | **11** | Soyut Sınıflar ve Arayüzler | [Hafta 11 PDF](./Ders_Notlari/Hafta_11_Soyut_Siniflar_ve_Arayuzler.pdf) | [Hafta 11 Kodlar](./Kodlar/Hafta_11_Soyut_Siniflar_ve_Arayuzler/) | 25 |
+| **12** | Operatör Aşırı Yükleme | [Hafta 12 PDF](./Ders_Notlari/Hafta_12_Operatorlerin_Asiri_Yuklenmesi.pdf) | [Hafta 12 Kodlar](./Kodlar/Hafta_12_Operatorlerin_Asiri_Yuklenmesi/) | 27 |
 
 ---
 
@@ -29,7 +30,7 @@ Bu depo, **MRM3049 Nesne Yönelimli Programlama** dersi kapsamında paylaşılan
 
 ```text
 .
-├── Ders_Notlari/      # Haftalık ders sunumlarının PDF kopyaları (Hafta 01–11)
+├── Ders_Notlari/      # Haftalık ders sunumlarının PDF kopyaları (Hafta 01–12)
 │   ├── Hafta_01_Giris_ve_CPP_Temelleri.pdf
 │   ├── Hafta_02_Kontrol_Yapilari_ve_Donguler.pdf
 │   ├── Hafta_03_Fonksiyonlar.pdf
@@ -40,8 +41,9 @@ Bu depo, **MRM3049 Nesne Yönelimli Programlama** dersi kapsamında paylaşılan
 │   ├── Hafta_08_OOP_Kavramlari.pdf
 │   ├── Hafta_09_Siniflar.pdf
 │   ├── Hafta_10_Kalitim_ve_Polimorfizm.pdf
-│   └── Hafta_11_Soyut_Siniflar_ve_Arayuzler.pdf
-├── Kodlar/            # Haftalık derlenebilir bağımsız C++ örnekleri (Hafta 01–11)
+│   ├── Hafta_11_Soyut_Siniflar_ve_Arayuzler.pdf
+│   └── Hafta_12_Operatorlerin_Asiri_Yuklenmesi.pdf
+├── Kodlar/            # Haftalık derlenebilir bağımsız C++ örnekleri (Hafta 01–12)
 │   ├── Hafta_01_Giris_ve_CPP_Temelleri/
 │   ├── Hafta_02_Kontrol_Yapilari_ve_Donguler/
 │   ├── Hafta_03_Fonksiyonlar/
@@ -53,6 +55,7 @@ Bu depo, **MRM3049 Nesne Yönelimli Programlama** dersi kapsamında paylaşılan
 │   ├── Hafta_09_Siniflar/
 │   ├── Hafta_10_Kalitim_ve_Polimorfizm/
 │   ├── Hafta_11_Soyut_Siniflar_ve_Arayuzler/
+│   ├── Hafta_12_Operatorlerin_Asiri_Yuklenmesi/
 │   └── README.md
 ├── LICENSE            # Lisans belgesi
 └── README.md          # Ders ve depo rehberi

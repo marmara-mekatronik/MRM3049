@@ -21,6 +21,7 @@ Bu dizin, **Marmara Üniversitesi Teknoloji Fakültesi Mekatronik Mühendisliği
 | **09** | [Hafta_09_Siniflar/](./Hafta_09_Siniflar/) | Sınıfların İleri Düzeyi ve Kopyalama Semantiği | 21 teori + 6 laboratuvar |
 | **10** | [Hafta_10_Kalitim_ve_Polimorfizm/](./Hafta_10_Kalitim_ve_Polimorfizm/) | Kalıtım ve Çok Biçimlilik | 13 teori + 6 laboratuvar |
 | **11** | [Hafta_11_Soyut_Siniflar_ve_Arayuzler/](./Hafta_11_Soyut_Siniflar_ve_Arayuzler/) | Soyut Sınıflar ve Arayüzler | 19 teori + 6 laboratuvar |
+| **12** | [Hafta_12_Operatorlerin_Asiri_Yuklenmesi/](./Hafta_12_Operatorlerin_Asiri_Yuklenmesi/) | Operatör Aşırı Yükleme | 21 teori + 6 laboratuvar |
 
 ---
 
