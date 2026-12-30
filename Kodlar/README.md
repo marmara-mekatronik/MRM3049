@@ -10,7 +10,7 @@ Bu dizin, **Marmara Üniversitesi Teknoloji Fakültesi Mekatronik Mühendisliği
 
 | Hafta | Klasör | Konu Başlığı | İçerik |
 | :---: | :--- | :--- | :--- |
-| **01** | [Hafta_01_Giris_ve_CPP_Temelleri/](./Hafta_01_Giris_ve_CPP_Temelleri/) | OOP Vizyonu ve C++ Temelleri | 28 örnek |
+| **01** | [Hafta_01_Giris_ve_CPP_Temelleri/](./Hafta_01_Giris_ve_CPP_Temelleri/) | OOP Vizyonu ve C++ Temelleri | 31 örnek |
 | **02** | [Hafta_02_Kontrol_Yapilari_ve_Donguler/](./Hafta_02_Kontrol_Yapilari_ve_Donguler/) | Kontrol Yapıları, Karar Algoritmaları ve Döngüler | 19 örnek |
 | **03** | [Hafta_03_Fonksiyonlar/](./Hafta_03_Fonksiyonlar/) | Fonksiyonlar, Bellek Mimarisi ve Modülerlik | 13 tekil + 2 modüler proje |
 | **04** | [Hafta_04_Diziler_ve_Karakter_Dizileri/](./Hafta_04_Diziler_ve_Karakter_Dizileri/) | Diziler, Karakter Dizileri ve Dinamik Vektörler | 15 örnek |
@@ -31,7 +31,7 @@ Bu dizin, **Marmara Üniversitesi Teknoloji Fakültesi Mekatronik Mühendisliği
 
 ```bash
 cd Hafta_01_Giris_ve_CPP_Temelleri
-g++ -std=c++14 -Wall -Wextra 01_sinif_class_nedir.cpp -o program
+g++ -std=c++14 -Wall -Wextra 04_ilk_program.cpp -o program
 ./program
 ```
 
