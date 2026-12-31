@@ -13,7 +13,7 @@ class Sicaklik {
 private:
     double kelvin;                  // İç gösterim: istemciden gizli
 public:
-    explicit Sicaklik(double celsius) : kelvin(celsius + 273.15) {}
+    explicit Sicaklik(double celsius) : kelvin(celsius < -273.15 ? 0.0 : celsius + 273.15) {}
 
     double celsiusOku() const    { return kelvin - 273.15; }
     double fahrenheitOku() const { return celsiusOku() * 9.0 / 5.0 + 32.0; }

@@ -1,6 +1,6 @@
 /**
  * @file 17_explicit_sorunu.cpp
- * @brief Tek argümanlı kurucularda örtük tür dönüşümü (implicit conversion) sorunu
+ * @brief Örtük dönüşüm sorunu: tek argümanlı kurucu ile int değerin sessizce DCMotor nesnesine dönüşmesi
  * @author Dr. Hüseyin Yüce
  *
  * Nesne Yönelimli Programlama - Hafta 7
@@ -9,22 +9,25 @@
 
 #include <iostream>
 
-class PwmGorevOrani {
+class DCMotor {
 private:
-    int yuzde;
+    int pin;
 public:
-    PwmGorevOrani(int y) : yuzde(y) {}     // explicit DEĞİL
-    int deger() { return yuzde; }
+    DCMotor(int p) : pin(p) {                        // explicit DEĞİL
+        std::cout << "  [Kurucu] pin " << pin << " icin motor\n";
+    }
+    int pinOku() { return pin; }
 };
 
-void motoruSur(PwmGorevOrani g) {
-    std::cout << "Motor %" << g.deger() << " gorev orani ile suruluyor\n";
+void testEt(DCMotor m) {                             // Motor test fonksiyonu
+    std::cout << "  Test edilen: pin " << m.pinOku() << "\n";
 }
 
 int main() {
-    motoruSur(PwmGorevOrani(40));   // Açık niyet
-    motoruSur(1500);                // Örtük dönüşüm: int -> PwmGorevOrani
-    PwmGorevOrani g = 75;           // Kopya ilklendirmede örtük dönüşüm
-    motoruSur(g);
+    DCMotor sol(5);
+    testEt(sol);              // Amaçlanan kullanım
+    testEt(7);                // Örtük dönüşüm: 7 -> DCMotor(7)
+    DCMotor sag = 6;          // Kopya ilklendirmede örtük dönüşüm
+    testEt(sag);
     return 0;
 }
