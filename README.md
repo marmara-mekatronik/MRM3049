@@ -80,7 +80,7 @@ g++ -std=c++14 -Wall -Wextra <dosya_adi>.cpp -o program
 
 * `-std=c++14`: ISO C++14 standardını etkinleştirir.
 * `-Wall -Wextra`: Temel ve ek derleyici uyarılarını açar.
-* Dinamik bellek örneklerinde bellek sızıntısı ve taşma denetimi için `-fsanitize=address -g` bayrakları eklenebilir.
+* Dinamik bellek örneklerinde taşma ve geçersiz erişim denetimi için `-fsanitize=address -g` bayrakları eklenebilir. Bu bayraklar Linux'ta bellek sızıntılarını da bildirir; macOS'ta sızıntı için `leaks` aracı kullanılır (bkz. `Kodlar/README.md`).
 
 ---
 

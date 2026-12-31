@@ -37,8 +37,14 @@ g++ -std=c++14 -Wall -Wextra 04_ilk_program.cpp -o program
 
 ### Bellek Hatalarını Denetleme (AddressSanitizer)
 
-Dinamik bellek (`new` / `delete`) kullanılan haftalarda sızıntı veya geçersiz erişimleri yakalamak için:
+Dinamik bellek (`new` / `delete`) kullanılan haftalarda dizi sınırı aşımı, silinmiş belleğe erişim ve çift serbest bırakma hatalarını yakalamak için:
 
 ```bash
 g++ -std=c++14 -Wall -Wextra -fsanitize=address -g dosya.cpp -o program && ./program
+```
+
+**Bellek sızıntısı:** Linux'ta aynı komut, program biterken sızıntıları da bildirir. macOS'ta Apple derleyicisi bunu desteklemez; program `-fsanitize=address` olmadan derlenip `leaks` aracıyla denetlenir:
+
+```bash
+g++ -std=c++14 -Wall -Wextra -g dosya.cpp -o program && leaks --atExit -- ./program
 ```
