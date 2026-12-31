@@ -5,7 +5,7 @@ void takas(int& a, int& b) {
     a = b;
     b = gecici;
 }
-void tersCevir(int* bas, int* son) {   // ön koşul: bas < son
+void tersCevir(int* bas, int* son) {   // ön koşul: bas < son, O(n)
     for (int* sag = son - 1; bas < sag; ++bas, --sag) takas(*bas, *sag);
 }
 int main() {

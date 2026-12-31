@@ -98,7 +98,7 @@ Bazı programlarda hatalı kullanım yorum satırında durur. Yorum işaretini k
 2. **28** · Diziyi eleman sayısıyla birlikte fonksiyonlara verin. Ortalamayı, en düşük ve en yüksek kanalı bulun. Gerilimi 4.5 V'tan büyük olan kanallar için `ALARM` yazın.
 3. **29** · Ölçümleri klavyeden okuyun ve son 5 değerin dairesel tamponla ortalamasını alın. Tampon dolana kadar yalnız dolu gözler hesaba katılır. 0..1023 dışındaki değer için `Aralık dışı: X` yazın.
 4. **30** · Filtrelenmiş değerleri `std::vector` içinde saklayın. Girdi bitince kayıt sayısını ve en büyük değeri yazdırın; kayıt yoksa `Kayıt yok` yazın.
-5. **31** · `$GPRMC` cümlesini virgüllerden alanlara ayırın. Konum için en az 10 alan, `A` durumu, en az 6 karakterlik saat, en az 2 karakterlik enlem ve en az 3 karakterlik boylam gerekir. Aksi durumda `Konum yok` yazın. Sağlama toplamı bu adımda denetlenmez.
+5. **31** · `$GPRMC` cümlesini virgüllerden alanlara ayırın. Konum için en az 10 alan, `A` durumu, en az 6 karakterlik saat, en az 3 karakterlik enlem ve en az 4 karakterlik boylam gerekir; iki yön harfi (4. ve 6. alan) de boş olmamalıdır. Aksi durumda `Konum yok` yazın. Sağlama toplamı bu adımda denetlenmez.
 
 ### 27 numaralı programın çıktısı
 

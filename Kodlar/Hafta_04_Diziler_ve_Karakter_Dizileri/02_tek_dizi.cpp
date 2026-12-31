@@ -10,5 +10,5 @@ int main() {
         toplam += s[i];                     // i. eleman
     }
     std::cout << "Sensör 8: " << s[8] << " C\n";
-    std::cout << "Ortalama: " << toplam / 10.0 << " C\n";
+    std::cout << "Ortalama: " << static_cast<double>(toplam) / N << " C\n";
 }

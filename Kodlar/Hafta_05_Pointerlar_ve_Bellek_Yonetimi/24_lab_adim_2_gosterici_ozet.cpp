@@ -1,7 +1,7 @@
 // Kaynak: 24_lab_adim_2_gosterici_ozet.cpp
 #include <iostream>
 const int AZAMI = 100;
-void ozet(const double* bas, const double* son) {   // ön koşul: bas < son
+void ozet(const double* bas, const double* son) {   // ön koşul: bas < son, O(n)
     double t = 0, en = *bas;
     for (const double* p = bas; p != son; ++p) { t += *p; if (*p > en) en = *p; }
     std::cout << son - bas << " ölçüm: ortalama " << t / (son - bas)

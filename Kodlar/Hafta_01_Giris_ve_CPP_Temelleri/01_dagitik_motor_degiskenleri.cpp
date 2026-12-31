@@ -6,7 +6,7 @@ int main() {
     int motor1Hiz{1200};  // sol motorun hızı (RPM)
     int motor2Hiz{1500};  // sağ motorun hızı (RPM)
 
-    // Programın herhangi bir satırı bu değişkene yazabilir.
+    // main içindeki herhangi bir satır bu değişkene yazabilir.
     motor1Hiz = -9999;    // Geçersiz hız, ama kimse engellemez.
 
     std::cout << "Sol motor: " << motor1Hiz << "\n";

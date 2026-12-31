@@ -6,7 +6,7 @@ int main() {
     int enBuyuk = 0, enKucuk = 0;
     long long toplam = 0;       // toplam int sınırını aşabilir
 
-    // 0 (bitiş değeri), negatif sayı ya da girdi sonu durdurur
+    // 0 (bitiş değeri), negatif sayı, harf ya da girdi sonu durdurur
     while (std::cin >> sayi && sayi > 0) {
         if (adet == 0 || sayi > enBuyuk) enBuyuk = sayi;
         if (adet == 0 || sayi < enKucuk) enKucuk = sayi;

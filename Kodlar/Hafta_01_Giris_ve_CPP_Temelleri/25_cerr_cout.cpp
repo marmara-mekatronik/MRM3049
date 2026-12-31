@@ -4,7 +4,7 @@
 int main() {
     int pay = 10;
     int payda = 0;
-    std::cin >> payda;  // bölen: önce 0, sonra 2 yazıp deneyin
+    std::cin >> payda;  // bölen: bir kez 0, bir kez 2 ile çalıştırın
 
     if (payda == 0) {
         // cerr: hata mesajlarının ayrı akışı

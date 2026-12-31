@@ -1,13 +1,13 @@
 // Kaynak: 26_lab_adim_4_sensor_kuyrugu.cpp
 #include <iostream>
 const int K = 3;
-void ozet(const double* bas, const double* son) {   // ön koşul: bas < son
+void ozet(const double* bas, const double* son) {   // ön koşul: bas < son, O(n)
     double t = 0, en = *bas;
     for (const double* p = bas; p != son; ++p) { t += *p; if (*p > en) en = *p; }
     std::cout << son - bas << " ölçüm: ortalama " << t / (son - bas)
               << " V, en yüksek " << en << " V\n";
 }
-double* ileri(double* p, double* bas, double* son) {   // sondan sonra başa
+double* ileri(double* p, double* bas, double* son) {   // sondan sonra başa, O(1)
     return p + 1 == son ? bas : p + 1;
 }
 int main() {

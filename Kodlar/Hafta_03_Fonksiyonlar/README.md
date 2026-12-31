@@ -63,7 +63,7 @@ Ekranda üç motorun durumu yazmalıdır. Motor 2 satırı `KRİTİK` ile biter.
 | [22_lab_adim_1_aci_fonksiyonlari.cpp](./22_lab_adim_1_aci_fonksiyonlari.cpp) | Açı dönüşümü ve sınır denetimi fonksiyonları | Girdi `45 90 200 -30 -91`:<br><code>45 derece = 0.785398 rad: uygun</code><br><code>90 derece = 1.5708 rad: uygun</code><br><code>200 derece = 3.49066 rad: sınır dışı</code><br><code>-30 derece = -0.523599 rad: uygun</code><br><code>-91 derece = -1.58825 rad: sınır dışı</code> |
 | [23_lab_adim_2_referansla_guncelleme.cpp](./23_lab_adim_2_referansla_guncelleme.cpp) | Referansla güvenli güncelleme | Laboratuvar adımları (aşağıda) |
 | [24_lab_adim_3_uc_eklem.cpp](./24_lab_adim_3_uc_eklem.cpp) | Üç eklem, `const &` ve varsayılan hız | Laboratuvar adımları (aşağıda) |
-| [25_lab_adim_4_moduler_kinematik/](./25_lab_adim_4_moduler_kinematik/) | Kinematik kütüphanesi ([kinematik.h](./25_lab_adim_4_moduler_kinematik/kinematik.h), [kinematik.cpp](./25_lab_adim_4_moduler_kinematik/kinematik.cpp), [main.cpp](./25_lab_adim_4_moduler_kinematik/main.cpp)) | Laboratuvar adımları (aşağıda) |
+| [25_lab_adim_4_moduler_kinematik/](./25_lab_adim_4_moduler_kinematik/) | Kinematik modülü ([kinematik.h](./25_lab_adim_4_moduler_kinematik/kinematik.h), [kinematik.cpp](./25_lab_adim_4_moduler_kinematik/kinematik.cpp), [main.cpp](./25_lab_adim_4_moduler_kinematik/main.cpp)) | Laboratuvar adımları (aşağıda) |
 | [26_lab_ek_gorev_1_aci_sarma.cpp](./26_lab_ek_gorev_1_aci_sarma.cpp) | Açıyı özyinelemeyle sarma | Girdi `190 -190 540 -180 45 36001`:<br><code>190 -&gt; -170</code><br><code>-190 -&gt; 170</code><br><code>540 -&gt; 180</code><br><code>-180 -&gt; 180</code><br><code>45 -&gt; 45</code><br><code>36001: aralık dışı</code> |
 | [27_lab_ek_gorev_2_uc_nokta.cpp](./27_lab_ek_gorev_2_uc_nokta.cpp) | İki kollu robotun uç noktası | Girdi `0 0`, `90 0`, `30 60`, `90 -90`:<br><code>x = 0.500 m, y = 0.000 m</code><br><code>x = 0.000 m, y = 0.500 m</code><br><code>x = 0.260 m, y = 0.350 m</code><br><code>x = 0.200 m, y = 0.300 m</code> |
 
@@ -130,7 +130,7 @@ Bu programlar ekrana soru yazmadan değer bekler. Değeri yazıp Enter tuşuna b
 
 | Dosya | Denenecek girdi | Gözlemlenecek davranış |
 | :--- | :--- | :--- |
-| 18 | `4`, `20`, `21`, `abc` | Çağrılar ve dönüşler yazılır. `21` ve harf reddedilir. |
+| 18 | `4`, `20`, `21`, `abc` | Çağrılar ve dönüşler yazılır. Baştaki tam sayı okunur: `2.5` → 2, `4abc` → 4. `21` gibi sınır dışı değer ve `abc` gibi harfle başlayan girdi reddedilir. |
 | 21 | Motor modülünün deneme verisi | Motor üç durum arasında geçiş yapar. |
 | 22 | `45 90 200 -30 -91` | Her açı radyana çevrilir ve sınırla karşılaştırılır. |
 | 23 | `45 200 -30 -91 90` | Sınır dışı hedefte konum değişmez. |
@@ -181,6 +181,8 @@ kabul: hedef 90, konum 90 derece = 1.5708 rad
 ### 24 ve 25 numaralı programların deneme verisi
 
 Girdi biçimi `eklem_no hedef_açı` şeklindedir. 25 numaralı programı yukarıdaki modül komutuyla derleyin.
+
+Eklem numarasını tam sayı yazın. `1.5 45` girilirse `1` eklem numarası, `0.5` hedef açı olarak okunur; `45` sonraki satıra kayar.
 
 ```bash
 /tmp/nyp03_kol <<'SON'

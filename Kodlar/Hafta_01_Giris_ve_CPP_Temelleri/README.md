@@ -44,7 +44,7 @@ Ekranda `Merhaba, Marmara Mekatronik!` yazmalıdır. Diğer örnekler için derl
 | [18_using_namespace_riski.cpp](./18_using_namespace_riski.cpp) | `using namespace std` ile ad çakışması | <code>100</code> |
 | [19_secici_using.cpp](./19_secici_using.cpp) | Yalnız `std::cout` adını açma | <code>Sistem hazır</code> |
 | [20_cikti_akisi.cpp](./20_cikti_akisi.cpp) | `<<` zincirleme | <code>Motor hızı: 1500 RPM, Gerilim: 12.6 V</code> |
-| [21_girdi_akisi.cpp](./21_girdi_akisi.cpp) | `std::cin` ile klavyeden okuma | Girdi `1200`:<br><code>Hedef hız (RPM): Ayarlanan hız: 1200 RPM</code> |
+| [21_girdi_akisi.cpp](./21_girdi_akisi.cpp) | `std::cin` ile klavyeden okuma | Girdi `1200`:<br><code>Hedef hız (RPM): 1200</code><br><code>Ayarlanan hız: 1200 RPM</code> |
 | [22_girdi_hata_temizleme.cpp](./22_girdi_hata_temizleme.cpp) | `fail`, `clear` ve `ignore` | Girdi `abc`, sonra `1200`:<br><code>Geçersiz girdi</code><br><code>Hız: 1200 RPM</code> |
 | [23_iomanip_basamak.cpp](./23_iomanip_basamak.cpp) | `fixed` ve `setprecision` | <code>24.93</code><br><code>0.2493</code> |
 | [24_iomanip_sutun.cpp](./24_iomanip_sutun.cpp) | `setw` ile sütun hizalama | İki satır (aşağıda) |
@@ -91,11 +91,20 @@ K2    512   2.502   135.13 derece
 | 22 | `900` | Hata dalı çalışmaz: `Hız: 900 RPM` |
 | 25 | `0` | Hata mesajı yazılır, çıkış kodu 1 olur |
 | 25 | `2` | `Sonuç: 5`, çıkış kodu 0 olur |
+| 25 | `abc` | Bölen 0 kalır: sıfıra bölme iletisi, çıkış kodu 1 |
 | 29 | `51` | Tablo yazılır, çıkış kodu 0 olur |
 | 29 | `2000` | Sayı 0-1023 dışındadır, çıkış kodu 1 olur |
 | 29 | `abc` | Okuma başarısız olur, çıkış kodu 1 olur |
+| 29 | `12.5` | `12` okunur, tablo yazılır |
+| 29 | `1e3` | `1` okunur, tablo yazılır |
 
 Çıkış kodunu programdan hemen sonra `echo $?` komutuyla görebilirsiniz.
+
+22 numaralı program ikinci girdiyi denetlemez. İkinci kez de harf girilirse `Hız: 0 RPM` yazar. Geçerli değer girilene kadar tekrar sormayı Hafta 2'de döngüyle yapacağız.
+
+25 numaralı programa `abc` girilirse okuma başarısız olur ve bölen 0 kalır. Bu yüzden sıfıra bölme iletisi çıkar.
+
+`std::cin` tam sayı okurken tam sayıya ait olmayan ilk karakterde durur. 29 numaralı programda `12.5` girdisinden 12, `1e3` girdisinden 1 okunur ve program hata vermez.
 
 ## Derleyici deneyleri
 
@@ -113,7 +122,7 @@ K2    512   2.502   135.13 derece
 
 ## Laboratuvar adımları
 
-26, 27, 28 ve 29 aynı programın aşamalarıdır. Her adımda bir öncekinin kodunu koruyup üzerine ekleyin.
+26, 27, 28 ve 29 aynı programın aşamalarıdır. Her adımda bir öncekinin kodunu koruyup üzerine ekleyin, gerektiğinde ilgili satırları değiştirin. 28'de tek tek yazdırma satırları tabloya döner. 29'da sabit ham sayının (51) yerini klavyeden okuma alır.
 
 1. **26** · Referans gerilimini ve ADC'nin en büyük sayısını `const` yapın. 51 sayısını `static_cast` ile gerilime çevirin.
 2. **27** · LM35 katsayısını ekleyip sıcaklığı hesaplayın. Gerilimi 3, sıcaklığı 2 ondalık basamakla yazdırın.

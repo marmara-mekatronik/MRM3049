@@ -12,6 +12,7 @@ int main() {
     for (int m = 0; m < MOTOR; ++m) {
         int toplam = 0;
         for (int k = 0; k < OLCUM; ++k) toplam += s[m][k];
-        std::cout << "Motor " << m + 1 << ": " << toplam / 4.0 << " C\n";
+        std::cout << "Motor " << m + 1 << ": "
+                  << static_cast<double>(toplam) / OLCUM << " C\n";
     }
 }

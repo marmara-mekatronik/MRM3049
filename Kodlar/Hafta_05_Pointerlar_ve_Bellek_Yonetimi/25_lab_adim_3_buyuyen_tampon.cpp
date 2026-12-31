@@ -1,13 +1,13 @@
 // Kaynak: 25_lab_adim_3_buyuyen_tampon.cpp
 #include <iostream>
 const int AZAMI = 1024;
-void ozet(const double* bas, const double* son) {   // ön koşul: bas < son
+void ozet(const double* bas, const double* son) {   // ön koşul: bas < son, O(n)
     double t = 0, en = *bas;
     for (const double* p = bas; p != son; ++p) { t += *p; if (*p > en) en = *p; }
     std::cout << son - bas << " ölçüm: ortalama " << t / (son - bas)
               << " V, en yüksek " << en << " V\n";
 }
-void buyut(double*& kayit, int& kapasite) {
+void buyut(double*& kayit, int& kapasite) {   // Zaman: O(n) - Ek Bellek: O(n)
     double* yeni = new double[2 * kapasite];                  // 1: ayır
     for (int i = 0; i < kapasite; ++i) yeni[i] = kayit[i];    // 2: kopyala
     delete[] kayit;                                           // 3: eskisini sil

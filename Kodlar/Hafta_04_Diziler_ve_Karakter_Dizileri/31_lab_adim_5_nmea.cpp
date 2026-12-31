@@ -18,7 +18,8 @@ int main() {
     while (std::cin >> c) {                     // cümlede boşluk yok
         std::vector<std::string> a = parcala(c);
         if (a.size() < 10 || a[0] != "$GPRMC" || a[2] != "A" ||
-            a[1].size() < 6 || a[3].size() < 2 || a[5].size() < 3) {
+            a[1].size() < 6 || a[3].size() < 3 || a[5].size() < 4 ||
+            a[4].empty() || a[6].empty()) {
             std::cout << "Konum yok\n"; continue;
         }
         std::cout << "Saat " << a[1].substr(0, 2) << ':'

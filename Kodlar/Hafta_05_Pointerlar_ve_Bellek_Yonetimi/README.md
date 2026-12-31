@@ -128,6 +128,8 @@ Dosya bu hâliyle `0 leaks for 0 total leaked bytes` verir. `isle` fonksiyonunun
 
 23-26 aynı kayıt tamponunun aşamalarıdır. Her dosya tek başına derlenir ve yalnız o adımda gereken kodu taşır. `ozet` fonksiyonu 24, 25 ve 26'da aynıdır.
 
+Karmaşıklık: `ozet`, `ileri` ve `tersCevir` (ek görev 1) için ek bellek O(1)'dir. `buyut` fonksiyonunun zamanı ve ek belleği O(n)'dir; kopyalama sırasında eski ve yeni blok birlikte durur.
+
 Ortak kurallar: değerler volt birimindedir ve değer aralığı denetlenmez. Ondalık biçimi ayarlanmaz (3.0 `3`, 2.5 `2.5`, 3.5 / 3 ise `1.16667` olarak yazılır). Hatalı girdide de program 0 çıkış koduyla biter.
 
 ### Adım 1: Boyutu çalışırken seçilen kayıt (23)
@@ -157,6 +159,7 @@ Ortak kurallar: değerler volt birimindedir ve değer aralığı denetlenmez. On
 - Dolu kuyruğa gelen ölçüm, ileti vermeden en eskinin üzerine yazılır.
 - Girdi bitince `Kuyrukta N ölçüm` yazılır; kuyruk doluysa içindeki 3 ölçümün `ozet`i de yazılır. Sayı okunamazsa `Geçersiz girdi`.
 - Kuyruğun boyutu sabit olduğundan dizi yeterlidir; `new` ve `buyut` bu adımda yoktur.
+- Adım 3'ten yalnız `ozet` fonksiyonu alınır. `buyut`, `AZAMI` sabiti ile `Kapasite N`, `Okuma yarıda kesildi` ve `Kayıt yok` çıktı satırları bu adımda kalkar.
 
 Adım 4'ü denemek için:
 

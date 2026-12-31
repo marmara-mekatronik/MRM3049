@@ -99,7 +99,7 @@ Bu programlar çalışınca sizden değer bekler. 12 ve 13 dışındakiler ekran
 
 ## Derleyici notu
 
-08 numaralı program bilerek `break` içermez. Apple clang bu geçiş için `-Wall -Wextra` ile uyarı vermez, `-Wimplicit-fallthrough` eklenince uyarır. GCC'nin `-Wextra` ile uyarması beklenir.
+08 numaralı program bilerek `break` içermez. Apple clang bu geçiş için `-Wall -Wextra` ile uyarı vermez, `-Wimplicit-fallthrough` eklenince uyarır. GCC ise `-Wextra` ile uyarır.
 
 ```bash
 g++ -std=c++14 -Wall -Wextra -Wimplicit-fallthrough 08_switch_fall_through.cpp -o /tmp/nyp02
@@ -113,6 +113,13 @@ g++ -std=c++14 -Wall -Wextra -Wimplicit-fallthrough 08_switch_fall_through.cpp -
 2. **29** · Her satırda komut, sıcaklık ve basınç okuyun. Sıcaklık 80'den veya basınç 6.0'dan büyükse KRİTİK yazıp PWM'i 0 yapın. Sıcaklık 70'ten veya basınç 5.0'dan büyükse UYARI yazın.
 3. **30** · `x` komutu veya kritik değer motoru kilitlesin. Kilit yalnız `r` komutuyla ve değerler kritik değilken açılsın.
 4. **31** · BEKLEME, CALISMA ve ACIL durumlarını `const int` olarak tanımlayın. Geçişleri iç içe `switch` ile yazın. ACİL DURUŞ durumundan doğrudan ÇALIŞMA durumuna geçilmesin.
+
+### Girdi kuralları
+
+* Komutları küçük harfle yazın (`x`, `r`).
+* Adım 2-4'te her satıra üç değeri eksiksiz yazın: `komut sıcaklık basınç`.
+* Ondalık ayırıcı noktadır (`45.5`). Okunamayan bir değer gelirse döngü ve program biter.
+* Adım 4'te ACİL DURUŞ sırasında `r` dışındaki komutlar ileti yazılmadan yok sayılır.
 
 ### Deneme verisi
 
