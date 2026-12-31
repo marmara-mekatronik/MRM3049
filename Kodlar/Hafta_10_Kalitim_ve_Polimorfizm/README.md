@@ -23,7 +23,9 @@ g++ -std=c++14 -Wall -Wextra 01_nesne_ve_adres.cpp -o /tmp/nyp10
 * **09 ve 10:** Bir taban referansı ile bir taban kopyasının çağırdığı metotları karşılaştırın. `kopyayla` fonksiyonundaki parametre türünü `const Motor&` yaparsanız ne değişir?
 * **12 ve 13:** Sol kimliği 7 yaptığınızda sağdan okunan değer hangi dosyada 7 olur? İki ara sınıfın kalıtım bildirimlerini karşılaştırın.
 
-## Kod Dosyaları Listesi (13 Teori + 6 Laboratuvar)
+## Kod Dosyaları Listesi (16 Teori + 6 Laboratuvar)
+
+20, 21 ve 22 numaralı dosyalar sonradan eklenen teori örnekleridir.
 
 | No | Dosya Adı | Konu | Beklenen Çıktı |
 | :---: | :--- | :--- | :--- |
@@ -40,6 +42,9 @@ g++ -std=c++14 -Wall -Wextra 01_nesne_ve_adres.cpp -o /tmp/nyp10
 | **11** | [11_sanal_yikici.cpp](./11_sanal_yikici.cpp) | Taban işaretçisi üzerinden güvenli silme | `Servo yıkıldı`<br>`Taban yıkıldı` |
 | **12** | [12_elmas_iki_taban.cpp](./12_elmas_iki_taban.cpp) | İki ayrı `Cihaz` alt nesnesi (elmas problemi) | `Sol 7`<br>`Sağ 0` |
 | **13** | [13_sanal_taban.cpp](./13_sanal_taban.cpp) | Sanal kalıtımla paylaşılan `Cihaz` alt nesnesi | `Sol 7`<br>`Sağ 7` |
+| **20** | [20_cok_seviyeli_kalitim.cpp](./20_cok_seviyeli_kalitim.cpp) | Çok seviyeli kalıtımda kurucu ve yıkıcı sırası | `Motor kuruldu`<br>`Servo kuruldu`<br>`Dijital servo kuruldu`<br>`Dijital servo yıkıldı`<br>`Servo yıkıldı`<br>`Motor yıkıldı` |
+| **21** | [21_coklu_kalitim.cpp](./21_coklu_kalitim.cpp) | İki ayrı tabandan çoklu kalıtım | `Sıcaklık 85 derece`<br>`Motor durdu` |
+| **22** | [22_kalitim_bicimleri.cpp](./22_kalitim_bicimleri.cpp) | `public`, `protected` ve `private` kalıtım | `Korumalı motor: Dur`<br>`Özel motor: Dur`<br>`Türemiş servo: Dur` |
 | **14** | [14_lab_adim_1_kanal.cpp](./14_lab_adim_1_kanal.cpp) | Laboratuvar Adım 1: Kanalı kurucuda belirleme | `Kanal 1` |
 | **15** | [15_lab_adim_2_servo.cpp](./15_lab_adim_2_servo.cpp) | Laboratuvar Adım 2: Servo motoru taban referansıyla çalıştırma | `Kanal 1 \| 90 derece` |
 | **16** | [16_lab_adim_3_ortak_komut.cpp](./16_lab_adim_3_ortak_komut.cpp) | Laboratuvar Adım 3: İki motor için tek fonksiyon | `Kanal 1 \| 90 derece`<br>`Kanal 2 \| 50 adım` |

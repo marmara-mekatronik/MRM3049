@@ -20,7 +20,7 @@ Bu depo, **MRM3049 Nesne Yönelimli Programlama** dersi kapsamında paylaşılan
 | **07** | OOP'ye Giriş: Sınıflar, Nesneler ve Yaşam Döngüsü | [Hafta 07 PDF](./Ders_Notlari/Hafta_07_OOP_Giris.pdf) | [Hafta 07 Kodlar](./Kodlar/Hafta_07_OOP_Giris/) | 32 *(1 modüler proje)* |
 | **08** | OOP Kavramları: Kapsülleme ve Veri Gizleme | [Hafta 08 PDF](./Ders_Notlari/Hafta_08_OOP_Kavramlari.pdf) | [Hafta 08 Kodlar](./Kodlar/Hafta_08_OOP_Kavramlari/) | 21 |
 | **09** | Sınıfların İleri Düzeyi ve Kopyalama Semantiği | [Hafta 09 PDF](./Ders_Notlari/Hafta_09_Siniflar.pdf) | [Hafta 09 Kodlar](./Kodlar/Hafta_09_Siniflar/) | 27 |
-| **10** | Kalıtım ve Çok Biçimlilik | [Hafta 10 PDF](./Ders_Notlari/Hafta_10_Kalitim_ve_Polimorfizm.pdf) | [Hafta 10 Kodlar](./Kodlar/Hafta_10_Kalitim_ve_Polimorfizm/) | 19 |
+| **10** | Kalıtım ve Çok Biçimlilik | [Hafta 10 PDF](./Ders_Notlari/Hafta_10_Kalitim_ve_Polimorfizm.pdf) | [Hafta 10 Kodlar](./Kodlar/Hafta_10_Kalitim_ve_Polimorfizm/) | 22 |
 | **11** | Soyut Sınıflar ve Arayüzler | [Hafta 11 PDF](./Ders_Notlari/Hafta_11_Soyut_Siniflar_ve_Arayuzler.pdf) | [Hafta 11 Kodlar](./Kodlar/Hafta_11_Soyut_Siniflar_ve_Arayuzler/) | 25 |
 | **12** | Operatör Aşırı Yükleme | [Hafta 12 PDF](./Ders_Notlari/Hafta_12_Operatorlerin_Asiri_Yuklenmesi.pdf) | [Hafta 12 Kodlar](./Kodlar/Hafta_12_Operatorlerin_Asiri_Yuklenmesi/) | 27 |
 

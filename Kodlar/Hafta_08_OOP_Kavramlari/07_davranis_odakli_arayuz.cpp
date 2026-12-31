@@ -16,7 +16,7 @@ private:
     long toplamAdim;                // Aşınma takibi: konumla tutarlı olmalı
 public:
     StepMotor(int minA, int maxA)
-        : minAdim(minA), maxAdim(maxA), konumAdim(0), toplamAdim(0) {}
+        : minAdim(minA), maxAdim(maxA), konumAdim(minA), toplamAdim(0) {}
 
     void hedefeGit(int hedef) {     // Davranış: "hedefe git"
         if (hedef < minAdim) hedef = minAdim;

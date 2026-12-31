@@ -17,7 +17,7 @@ private:
 public:
     void ekle(double x) {
         olcumler.push_back(x);
-        if (x > enBuyuk) enBuyuk = x;
+        if (olcumler.size() == 1 || x > enBuyuk) enBuyuk = x;
     }
     // Hatalı: iç veriye yazılabilir referans döndürür
     std::vector<double>& olcumlerHatali() { return olcumler; }
